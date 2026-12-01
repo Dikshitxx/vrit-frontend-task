@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function LearnByDoing() {
   return (
-    <article className="relative min-h-[360px] rounded-[2rem] bg-[#5597a0] px-6 py-8 text-white sm:min-h-[400px] sm:px-8 sm:py-10 lg:min-h-[420px]">
+    <article className="relative h-[341px] w-full overflow-hidden rounded-[2rem] bg-[#5597a0] px-6 py-8 text-white">
       <div className="relative z-20 mr-[32%]">
         <h2 className="text-xl font-bold leading-tight sm:text-2xl lg:text-3xl">
           Learn by Doing
@@ -12,12 +12,12 @@ export default function LearnByDoing() {
         </p>
       </div>
 
-      <div className="pointer-events-none absolute -bottom-8 -right-4 z-10 h-[285px] w-[185px] sm:-right-6 sm:h-[350px] sm:w-[230px] lg:h-[385px] lg:w-[260px]">
+      <div className="pointer-events-none absolute -bottom-6 -right-4 z-10 h-[270px] w-[175px] sm:-right-5 sm:h-[298px] sm:w-[196px] lg:h-[313px] lg:w-[211px]">
         <Image
           src="/Doinng.png"
           alt=""
           fill
-          sizes="(max-width: 768px) 185px, 260px"
+          sizes="(max-width: 768px) 175px, 211px"
           className="object-contain object-bottom"
         />
       </div>
