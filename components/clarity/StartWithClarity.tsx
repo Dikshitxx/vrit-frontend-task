@@ -41,6 +41,7 @@ export default function StartWithClarity() {
                 src="/Group.png"
                 alt=""
                 fill
+                loading="eager"
                 sizes="(max-width: 768px) 180px, 211px"
                 className="object-contain object-bottom"
               />
