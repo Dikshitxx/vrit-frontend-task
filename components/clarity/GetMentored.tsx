@@ -18,7 +18,7 @@ export default function GetMentored() {
           alt=""
           fill
           sizes="(max-width: 768px) 245px, 276px"
-          className="object-contain object-bottom"
+          className="card-image-float object-contain object-bottom"
         />
       </div>
     </article>

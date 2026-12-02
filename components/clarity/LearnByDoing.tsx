@@ -70,7 +70,7 @@ export default function LearnByDoing() {
                 fill
                 loading="eager"
                 sizes="(max-width: 768px) 175px, 211px"
-                className="object-contain object-bottom"
+                className="card-image-float object-contain object-bottom"
               />
             </div>
           </div>
@@ -97,7 +97,7 @@ export default function LearnByDoing() {
                   alt=""
                   fill
                   sizes="(max-width: 768px) 86vw, 508px"
-                  className="object-contain object-bottom"
+                  className="card-image-float object-contain object-bottom"
                 />
               </div>
 

@@ -18,7 +18,7 @@ export default function AchieveAndShowcase() {
           alt=""
           fill
           sizes="(max-width: 768px) 213px, 244px"
-          className="object-contain object-bottom"
+          className="card-image-float object-contain object-bottom"
         />
       </div>
     </article>

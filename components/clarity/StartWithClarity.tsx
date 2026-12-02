@@ -70,7 +70,7 @@ export default function StartWithClarity() {
                 fill
                 loading="eager"
                 sizes="(max-width: 768px) 180px, 211px"
-                className="object-contain object-bottom"
+                className="card-image-float object-contain object-bottom"
               />
             </div>
           </div>
@@ -97,7 +97,7 @@ export default function StartWithClarity() {
                   alt=""
                   fill
                   sizes="(max-width: 768px) 60vw, 360px"
-                  className="object-contain object-left-bottom"
+                  className="card-image-float object-contain object-left-bottom"
                 />
               </div>
 
